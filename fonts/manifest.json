@@ -1,0 +1,1682 @@
+[
+ {
+  "file": "HurraMIT-HurraAmazighArabicDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "82390c4e0b3d7afc5e3c88ed98aeef62687b655ec637e7e328acaa832423927d"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "25a08e84e315ff011f3b5b63a6c7b1c7f20e88a9501469d6aad06183ee4aeb80"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "621f7969e93956965d0cbd4ff8717979c11fe6abf51d4b6c9f19394b65f33501"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "b7310b697f10744e0cd62e3ce85604acd5036ba8dc5c042b4236726e9b54c8c7"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicModern-Bold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "24947ee6d310e1ef3eb42a04dc44a29e5dc972a69b9341573d593455b6299a94"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "34e5b0bf3dd0a1caaa80097b858f32a255f7a2193eef2f3c47d2b0667bc0a7d1"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicModern-Light.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "2afea7372a72d584a201d6aaf623d04526398528952ca1744c49611e41a9d256"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicModern-Medium.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "c567268a449a74797cc1151c7fcd36aa5d4fa96d4b49dc722560dda2257e810d"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicModern-Regular.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "0d4fb24df70da3860a99833c45b44b7772b169e362f922fdeeaac6d0acb8d2dd"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "053b4a30cdd778618443a0981bdc7740fc6a12183a90800b2fafaae3fb58c0fa"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "32db753770cb77c29c347018a2d6f7313afdb4568b6e2e34cbb175764f058869"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "9175a64cde3881929ad990b86af47904a96f0c291e9fe2f17d93a07e92452b4c"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "7acf7e9a3aea829a6c4de705ee37b743907e44d5b45e824874c45fa36ad1940a"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "6be08e4a86c6186b399d846cb1e393a15cd9f809f49d27a70e10b2e4953ee288"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "e45a973dd12be25a6f2d4840cb25237542619869c0411464fbba4ba2e44ac8e9"
+ },
+ {
+  "file": "HurraMIT-HurraAmazighArabicRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Tamazight Arabic script Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "e6ef2c405d86974847dd60634f40f9b7f683e9d4a91338f3d4c739fe12da444b"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Balochi Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "2666a84c69750e91b67fcb730d12a72d5c3bb4ec0f51714ad76c4994f00ef7b0"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Balochi Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "6ebbff9b00f8c08c73664de8fa6d2b8e626cd838c968838810c93a81cd2d014f"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Balochi Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "108d78817054e7a287c693a2492187fea8d89251f0e5a91839ca017cc97d494b"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Balochi Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "afa2465e39dbff2e0a0b26bd33e8987bb6d0170bab9bd1a95f4f00960d5bbe1a"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiModern-Bold.ttf",
+  "family": "HurraMIT Hurra Balochi Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "6606c7e391ad2d656617415e6986a5cc5bf12193e2422b4d1b75a452b18088c0"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Balochi Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "c1922b1d9243333c6d2be4f48c9fa817895e6bbfb39f29374e338b956fef31b9"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiModern-Light.ttf",
+  "family": "HurraMIT Hurra Balochi Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "f59aa169971c91b1987cbbcdcee9e92dabc45857c74760f03986a8eec3dc1d7c"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiModern-Medium.ttf",
+  "family": "HurraMIT Hurra Balochi Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "9bb8bbb68d3b65b5fc34ccd28779e54480055d9172684e370225c0c0373331f0"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiModern-Regular.ttf",
+  "family": "HurraMIT Hurra Balochi Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "93369f86443cbd74058f38d9df72898400f63099d44a41929cd9686bc26dee19"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Balochi Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "9294ccbf89d82e7ed9ce253a8c8a1d7a3d80f9abdb4d6f7fa643ba314b21b235"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Balochi Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "1b5c3a70754598be0d0c1a8d22fccb29ad13dc2d8bdba2417295be075cb9aee3"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Balochi Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "4f3cdc15e850aeca5faa3213c9b7c2dc881a715ac04cce8c39113495a22e7c88"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Balochi Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "631e1abb6b4df55474dbd317505fdd03e096c1529c8901190d84008da7c2b4c9"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Balochi Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "4e61df56e0300d8ffdd35fda2367623c054d12fc4d4d3def1e5e4d56eca6db88"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Balochi Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "2d2d42e0069e31c7d838ecb1a1c387fdcf2337c0e7486b024963515829373e11"
+ },
+ {
+  "file": "HurraMIT-HurraBalochiRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Balochi Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "fea1a93fb224c6a6f73cf7773c40d208fc268d8600d77206473fa7e07c13fbb6"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "0f32133dbf8593e94271b785ecb80ea361b1b578a3017717a312c913b5d1c0cb"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "5712133955c59b6cb0d0fe5986f08e50e096028142c8620437414c223ab544df"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "6d293b5f81387da76edc3402b26c8bb41073a37ba7316c0f4c02ab8a95e2c721"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "0132b02221a53c331a603e1b9de73b0f9d88e1aa58c46052ff73134d07380fa2"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiModern-Bold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "17b4e42a088aef19d926789ca48b87ed18c7df8a47d4279e48d0412de2ce3c7f"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "0fb1e5c6e6908b539acfbf5c20dfbea99e248f6b4d92f5f62456d4be3ac49282"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiModern-Light.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "7e47f5f68f23ef92bc30ae9fa24b2f8fc41fea5f8a49308e0af72577b75e6542"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiModern-Medium.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "04d5dd5d9b325616548ebff81e05628d652d33a777b47e1d26abd2fc2bfcc930"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiModern-Regular.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "6449eaaa3c9f6b5255c4b8954e5b282d967d20362b262de11479b53de1e4c508"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "03a350da3763bf527d40a9a1f0cd0f0be1fb6fe39aff3b713886a2572d4c4036"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "e207b95f8948e469e8297536f158db181a00e51e0a7071533ae795fd5e0d1076"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "5acb442acbcb1e5aca404e3a798be352e5230bb2a58a58c1db9ac1fa22ceeff2"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "1a5f97843be2e0a96ce79441400de81b2bc1ee2ef39b01943a49077c35c2de35"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "0b5577150cf87f25549c1f3ff1227fafa5dc07b5a07502471f2ac90a7c5d4510"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "39205110e9e8410c4583e55f7525f6c0673d9b8deb068d6dcfd69985e3a4c154"
+ },
+ {
+  "file": "HurraMIT-HurraHausaAjamiRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Hausa Ajami Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "3081dede0b645443fcc9739775db85771e4f6687531be2289cf793599d7934af"
+ },
+ {
+  "file": "HurraMIT-HurraJawiDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "9fcca1a6deb9b109ccbc5b54fe27eba2ff2f07dbc55472c7b77f6b61ffa6cc0c"
+ },
+ {
+  "file": "HurraMIT-HurraJawiDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "0c58c3f46ea15e1e7e86a5b86f946e05799752b161a34c4f56822d1ca562af9d"
+ },
+ {
+  "file": "HurraMIT-HurraJawiKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "436872e5c650c3fc5e89136a8e230cffa074678c7a68ceb7c9f31126d8f3e31a"
+ },
+ {
+  "file": "HurraMIT-HurraJawiKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "52c6e27b3caa43cc53420ffd9b1ae054eb36756b80762128c2b49cb9516eb16c"
+ },
+ {
+  "file": "HurraMIT-HurraJawiModern-Bold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "8afd014477e9fb7da9700b51a03b9b4f4b8bccb64f7faa0c6a2ac0c52d55a57c"
+ },
+ {
+  "file": "HurraMIT-HurraJawiModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "56554932f945c94ce5a27ccf9275dec2da6881043a75be1300bcac86f8ce2cef"
+ },
+ {
+  "file": "HurraMIT-HurraJawiModern-Light.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "56fc11bc57f18e40d379546e37b01eac0a09f715398b7f8259bb3910ab5ec16d"
+ },
+ {
+  "file": "HurraMIT-HurraJawiModern-Medium.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "851fc6f396405f13d70eda08bb40c9bf95836e9e74db4592527d4e616e94d291"
+ },
+ {
+  "file": "HurraMIT-HurraJawiModern-Regular.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "89ba02eccc1a4fb1bcd527782da2df78150f5e4e570eaebe604fe8f4daea1258"
+ },
+ {
+  "file": "HurraMIT-HurraJawiNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "6cd9001c094e0a3a6f840166a2243dc9cff6e5864bc423958d19e770890a16ba"
+ },
+ {
+  "file": "HurraMIT-HurraJawiNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "3f49bc44648b4f5c907f4608c3c659fb2f38f150b554b8447eaa5a0fc5aeecd8"
+ },
+ {
+  "file": "HurraMIT-HurraJawiNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "9323f2ada2eef318a4a8b83b7c870daf9c7c2a8eca7ee006b8800d48a1000131"
+ },
+ {
+  "file": "HurraMIT-HurraJawiNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "816e796d26d660c7c5f8e441a7f47eef074d81efff95fab969cd5dedc2591e4b"
+ },
+ {
+  "file": "HurraMIT-HurraJawiNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "4091fc2d97a933b8d7f6a8e108d46b4815e42fb627771f3a223626b888a3f9b8"
+ },
+ {
+  "file": "HurraMIT-HurraJawiRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "9ec70986589cf61403a37ae280f32e5ebd3ea59b6d499d69388f1ae19db36701"
+ },
+ {
+  "file": "HurraMIT-HurraJawiRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Malay Jawi Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "08c4953d912e043eb33a75c4bffd2994abf4c36991912fe13f96ee8d9211d700"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "2ad0fe676f2fb896b45de9383e7aeb489b32e1d6ba10bffad46fb1694dd203c2"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Kashmiri Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "dd73fcb64fcb6cf6c1f2f3217ebf00dcf6cbdee15858de9ff02ef53ad3a831fe"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "7784e6af22bfd9183bd3beb4d976e4bc0605b3125abaffb603698584606328d9"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Kashmiri Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "d49ed210f7227a1b4a1dabd574d1dd80b107d72bbb4c8aa750ea16568fc47ab7"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriModern-Bold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "20c40cf10921eb28b2c76ef678fd49414b54a10e029aab0eec0d9b9ee4c0a3e0"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "bcf7732fcc732f2325bc42c3a28d9f6ee0b0f78c945d2627ab83d28877e6a6ae"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriModern-Light.ttf",
+  "family": "HurraMIT Hurra Kashmiri Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "1a29e364a969e057cf54334d6706a2102e6925f70c4da80110c1884ca7c0b865"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriModern-Medium.ttf",
+  "family": "HurraMIT Hurra Kashmiri Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "c0dd4ec04f39fba39a89ca69c9dd02fd16b4f77a77fbfb1a30a16c158660e0f6"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriModern-Regular.ttf",
+  "family": "HurraMIT Hurra Kashmiri Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "a2b4bf77067a162597d9137f2c973ed15ff6ff405c72db1b6be273f282b4c202"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "2439537df44f088c04c1eab4f7cc4ee2f150025fc436c52ea6aeb40e0848e049"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "ac72ad37729774bb537466388294068814c3df713bddccc7231a85d70cbc4b8d"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Kashmiri Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "ba0325a18275b5457e32689f278e199d71fa06f462f6f0b275106d92a69bb22d"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Kashmiri Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "5e439e34b2c8a49c6545b5a22676bb25732d4fbaf11fb7e0694f0c0dd1a3da08"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Kashmiri Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "592e50e3cf33677411341ee56626c32833821e2e65fbaeb597131c92a466cd9c"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Kashmiri Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "b6a8437181d8734e9fd336cf71399c9ee44373a27139fd873d5de0fb30eb00e2"
+ },
+ {
+  "file": "HurraMIT-HurraKashmiriRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Kashmiri Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "d2a1ff733b8c98bb0d0dbf87ff13ace2f016cdc80a549eb7a27a4516ab120490"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "39645c328715871fdf0101ea49913a9cfdfe474ff5f41c360399fa562129489f"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "56d27a0e0f0399fd79fa80e32c502b6927244589437f2c3b413133e762ade1f2"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "25de3a12a14aa0896a5f9097417782da1dce8b326ba2012ed66ade39be3197f7"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "8c2c5c6d8832e05834d9910febf9b719f29d97e795fea3785b8814d980fb3c40"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicModern-Bold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "ee74a1e5aebdee575f3483dc1cc2a9c2802cfdec72bcbc1533f308336b007e48"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "6953aa06059790be8be02843b66c8c4a4ead1b97246303d44c4f13bb46545dc5"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicModern-Light.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "e6efb5ea998fb1763897458fbbf7df2ebc892ef0ce8c369296a530ec9ff15fa1"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicModern-Medium.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "76c91a0c2359bb43055550e365705c0f60662d74c6a4f5a5e1f659280aa7e50d"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicModern-Regular.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "a67384c8978c56f2d75183d87fee52685ecd003dab24a1234d082c092c92f00c"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "74705227421f814e06741258d50a6ae084e5fd15ac69db2a3a1df8290a351cb9"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "5188d61ce67e5c728691a059696011380fb7c3f538dc0eabd85201a48b147af0"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "3e754bf3efb80c14063b01143077ecec5d83b1766716a81a081934ed1d73a0d3"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "4c2ce08278e6f846e936b76f0420de67a90f970bee54222c05ff7700b5c3fb6b"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "e84331046db8f8065f9c8c8c352ee47e54a9b8d502dffc831acff117fa97f456"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "a6117a583a3c1229ac485940eecc96739cb0978a3cb6724a6c15a84adad883ee"
+ },
+ {
+  "file": "HurraMIT-HurraKazakhArabicRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Kazakh Arabic script Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "9edea36ae8c8607f13777097300966a050722dafca769a6d9fc07626a531607d"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "49c179a1c772f57b120b777745eef866b634fb78379c42f2c922a4f6d01f5f08"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "9aa2ccaa56ca9be9fdeee9366a4612e7004bdc6d19b72a161239ad20e33981ae"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "1d4b6969b1105b72152f5ac6903df8fde0be26e7533a28a17233ed8b26b544de"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "d967c62594007c720e7b1b2e60de2133ff3d2e54a806f8699d02c7b61f7a01f6"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanModern-Bold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "fe5b4683742a8951a2375f35ef41ae5bf2155cbc228f52bcbcb38fa7fdabe77b"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "809ae9498e2ec16bf0786278dbac23b9e1099d9176183f43d3e280b68d74e095"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanModern-Light.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "1e9b7cfdd647d19bec69046fab99c40af2ac61da6de420c8b898efe0c889f91b"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanModern-Medium.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "8b5e61656a6d401e80037fe21846bd402876f02ffae8b822fddff662cfa6454a"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanModern-Regular.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "a770e59cd0e09d3733f90c25624977de9a965acaebc166638cf420d5ed8f80a5"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "c9d7ba1bf9bd68105d84cefbe9ceea92c7835d9ddec422f4a31d6d28997a855c"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "137192cc6a6fb1f4a60e1c67809ec0390879ac822084210697f8c798bca4ab35"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "fac45a114c09cea87dc8bcf15ae2de5f75fb2f164293ad0457a4d6e2a8541f4c"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "242260c851993d9f816a49999b64a1fea81fade85899c900129dc8da5221d5a2"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "4396057989078606f590514e4952ca85116aadce407d4d425827e658b4e2ac1b"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "e899ada2d6bcc437de810851f651aaf765d5ec0845d637c957e4679d9e4eb0d5"
+ },
+ {
+  "file": "HurraMIT-HurraOttomanRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Ottoman Turkish Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "fd7253e8d7cfeb6a356cc1920f893b1f7da365c6dda7c16ce31d6a5bf3e7f9e7"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Pashto Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "da00c82fe14d57c59f520dfa8a4f99cd468c25c38ed3383eef282fa3226830b9"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Pashto Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "805303b890e4bb9bdbb69e561e6c431f71948250a64ff068c8219f63c7e904f0"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Pashto Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "17db7222496e4d59550b7777631d54f4fabe98c4665d100e22e2b1330d0248fb"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Pashto Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "cd19755c6668c127339bc0c08c98a47ca976a27e08808a20c6210d8ec4ca7fca"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoModern-Bold.ttf",
+  "family": "HurraMIT Hurra Pashto Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "7166569c7c4bd512499747c7a08574b68d9f065e86600e10539645aeca9d37a4"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Pashto Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "4918dec42119925cee25b8ffaad5ebe12848706c710125446c5a9922c0213ae1"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoModern-Light.ttf",
+  "family": "HurraMIT Hurra Pashto Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "441f4b58bb224a2c1a7bfc6489d93ce100c7e4b97de5b681ebc73733aa7d25d9"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoModern-Medium.ttf",
+  "family": "HurraMIT Hurra Pashto Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "27ee616219537d8cd5299e4e8c578bb3b3f7e323537b81738bdb486ecfc8f018"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoModern-Regular.ttf",
+  "family": "HurraMIT Hurra Pashto Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "4a1740bb0cd892d326d1637b048a297fe44e2c1ca6250a95259c734a1d4773fe"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Pashto Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "d2c5a45f02359486268e469752afea3614f10e0efe17b3c7ef4e4eea48b43949"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Pashto Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "4c447c1a42481f3cc1371b06e1d243ac5c8619005898c2df238a7917ccb6830b"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Pashto Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "68ab688ae350dc315b132dde5597bd2a9f4dc24161b70ee7686b094904e22cd0"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Pashto Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "0e05036bfed9eb59f18f591cee4ca30ebe4e6efc4d4598aaec9c85480098104e"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Pashto Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "c935ca510ad1292bf6d4ff4956372cc0efa952167e06e1ede3b63844c43df8fc"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Pashto Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "562c7f3b3c623b5c903387949a979e85a4359d4b85a2bb7f6702cc134c1ca98f"
+ },
+ {
+  "file": "HurraMIT-HurraPashtoRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Pashto Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "609bd300457f7896264c08ccc450e9c639d31d857d0f22b1b9b7d492459798a1"
+ },
+ {
+  "file": "HurraMIT-HurraPersianDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Persian Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "b4a8a692edf12780b42cedf490bffac657bf177a6817384f4c9b53bcd456ec03"
+ },
+ {
+  "file": "HurraMIT-HurraPersianDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Persian Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "dffaf198d5c458a461f60ff1578e9e10dadb7412cc0c98a8c0a50638156f88d2"
+ },
+ {
+  "file": "HurraMIT-HurraPersianKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Persian Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "433d4a951cd9bdc6d94d68462dbb91716389e991f6feb862166c196ad2f0687c"
+ },
+ {
+  "file": "HurraMIT-HurraPersianKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Persian Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "f9f26f70b1462eb9d77d53d316a938e9c4ed34f277e18153486673728db8a913"
+ },
+ {
+  "file": "HurraMIT-HurraPersianModern-Bold.ttf",
+  "family": "HurraMIT Hurra Persian Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "b98dfe751add36494ba94b2be282a9285044f151f6cfbb1fb64536787bd00cab"
+ },
+ {
+  "file": "HurraMIT-HurraPersianModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Persian Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "1720d8c6f9b44570729d9230c0df8a39331e5b4eb41c4d5ce2357cee89853837"
+ },
+ {
+  "file": "HurraMIT-HurraPersianModern-Light.ttf",
+  "family": "HurraMIT Hurra Persian Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "768ec00e8d2d8deda8fa7045801b5a76ff4b0fcead3577d958c6f61ba8b230c4"
+ },
+ {
+  "file": "HurraMIT-HurraPersianModern-Medium.ttf",
+  "family": "HurraMIT Hurra Persian Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "b9a38abf114aa9e6d39683560e8c8be06b6a8bf5efb9731aaef57e3b6e49bbeb"
+ },
+ {
+  "file": "HurraMIT-HurraPersianModern-Regular.ttf",
+  "family": "HurraMIT Hurra Persian Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "fa436967a245e2496174547113828c11df23280859e591951cf1fa803449f21c"
+ },
+ {
+  "file": "HurraMIT-HurraPersianNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Persian Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "a7e6ef50ee681ca8a3d1af42768afc7e443a35a1c2c0cb2c62b10bb6a6f998cc"
+ },
+ {
+  "file": "HurraMIT-HurraPersianNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Persian Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "2a85f0f1de5217b70baf0c62bd26636a3087fef34b2efd3021587854ad068993"
+ },
+ {
+  "file": "HurraMIT-HurraPersianNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Persian Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "3cc6d1830076d38558f8fbba5fd8b6f662ff8b8e9c44758bf91391fb27ced109"
+ },
+ {
+  "file": "HurraMIT-HurraPersianNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Persian Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "fa1f47333016de788a491702c4597126ed4091549de38de472f81ce5917593a4"
+ },
+ {
+  "file": "HurraMIT-HurraPersianNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Persian Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "052a74919b667b56ed89844af962c4666c2405fbb8ce7268be0fbcca621fae65"
+ },
+ {
+  "file": "HurraMIT-HurraPersianRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Persian Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "eceb9bad3e305e8fccedcbfcbead5187b3a5d8dc654eab674a297952eecf3b58"
+ },
+ {
+  "file": "HurraMIT-HurraPersianRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Persian Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "9b5d9aae455c4d8e53bf01bf4c9a788901f263058f72fd253aaa4fb8d90bb865"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Sindhi Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "251461b6b7c245d557196b5df35f4511a40447a6a17af308516c61703604fdef"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Sindhi Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "ddbe0500276c589c92190a890bb80904a2343b8554380da604f00bad7ae3cceb"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Sindhi Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "b092a07d3e8e27e02453d0155d3aa59f484f588724fa3165eb8593df9eeccae4"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Sindhi Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "0a59eea315b0c7e148ce8efbfb207330928eb1f4fe725ef01e95a407383172fc"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiModern-Bold.ttf",
+  "family": "HurraMIT Hurra Sindhi Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "3b580d9d09aa7d9e49044da65ec41fb1ebf489a17a661edb6d9d1d0ad6948960"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Sindhi Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "e00e9197603b5b54f66c3a55ed0608e32bcbcf5995965c83fd735ee57128d8f8"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiModern-Light.ttf",
+  "family": "HurraMIT Hurra Sindhi Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "ad867e5e62035dcd19721302a82c14ecf609f15e6ce734c9cd565e6156dc1021"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiModern-Medium.ttf",
+  "family": "HurraMIT Hurra Sindhi Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "0e27377b2b52a63dcf518d7cc7ee1024ae3f8558e80a128ac51f60d8765da9ff"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiModern-Regular.ttf",
+  "family": "HurraMIT Hurra Sindhi Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "cd8498a70b4cdf34a68e88a715c1a6f5c5db854365a204f1c1f0f9fd7b19286b"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Sindhi Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "290ac99a3b3d82d84b106befeed7e46aafa86cedca57daa9450d8e79b1e3b23c"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Sindhi Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "03087e787a812b7ebc5a36a26bc5692e4f97354d298ce43b75f1ae8eec6f415b"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Sindhi Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "e41ea2d978c0b8f0b0a749b6cd3bc991bedca41757a1f354d2c749b2b005e026"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Sindhi Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "17d5a3678c137e3b9a85d9b466f75b651af0667762a1ee945084a44d40b9cead"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Sindhi Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "d571af5b960aeb081c4e89c0a43c53adcf127530e5cafb4dbdecbfbf204d9930"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Sindhi Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "332e6ee71a4a31a16ec21e6fc990681233101dd3a6abc4ffd00dad378f49de96"
+ },
+ {
+  "file": "HurraMIT-HurraSindhiRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Sindhi Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "c1bf7bff845580055ad7d5069b1c3e7360f0d35c0bb374c04bd270aeca09a4e6"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "14705fdf5208236afec63dedf538c4a632f18474c9bf4fc17639069e7e503c60"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "a14d3d9f77d7666abf762951d4a6560a55c76c29ea96348b2f5068fb021715fe"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "c8e43b38e2785ef274b4defd7d98c191e524082eb6f7cf86dbdbdfc18aaafafb"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "e3e7fddf478dafe63e53eb314ca2e5b971f7101f2dfb8fca26fd7cfa85a3cf53"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniModern-Bold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "91cfcdb8260d1f130109d83e169dc0c88bda52392b929349791e2fe636204616"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "ee635d543cca86c6451a129d0acdd8cde93cb6d3adcd668b22b5c9a2b408a1ff"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniModern-Light.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "9f556b656b59eb3d2804e93d8968de0890f3ab3c14c248f29d0871add8eb47f4"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniModern-Medium.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "6646b62b8389c98f9ae1446dbc0a32a42cfcbb4ffd67501d2744ba010f88ff8f"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniModern-Regular.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "d9c51c6cd554f0e973b914104252fd006e0599db8ab4f593a567b26e3d07a9c9"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "be1271cd670c84aedcc273c71e1abc2620921c0d0f254cab8336ead2814bf418"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "665b293bd3a5af1ad0aa034433e0f987ab925dddc77e48f73c85c178189d86d2"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "977f1b62c3919e483054e11244b17f161d8127ff5544a06abd14a1f73efbab77"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "b52d1b80d915ce08e0a6c9a0fa934a621e3bb7dce8db92b34946a87109b4f69e"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "4e77bb43482493a78519e00493aaa6f4bd6b8c044531c5e84404066dbf5ef167"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "a8261579a7f6f5375e838ca29f30d8af7df3c3a36e16f173c4d4c59dcb0eddce"
+ },
+ {
+  "file": "HurraMIT-HurraSoraniRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Kurdish Sorani Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "83cd54ff628291cf6b14694ac11a3e5c824bd38eb10f1b2f054329a96cd933c4"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "2a5e6c8e7dce292e4c3ff2567a24f689d6259c30b923a606da44feec051ea876"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "02958a1800ad089d7561b97d125e5d5c0a17ecdec94d9910047a14ab6a2a611f"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "427079e4bf0f56111e286cde0c6b345d8de987d2488a9daf0ecd0c1f09b01808"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "dbc45d55dee2be233457229b10852479334c06bb4462d5850714d142ea76b407"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiModern-Bold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "1d79d37ce3eeaece564ef9b97c1fccb0620a58c7f084e679fd2e181ae38abdad"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "a510760939db02734620a036ef28f3fe7fe9a66fc890f339c9b1f1a7fd2d6edd"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiModern-Light.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "c7036f33b76233e4a25dbece20e1dcbe313d3edb23458ff68f7a10b8c3b30589"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiModern-Medium.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "12fce66afbf701c4f8d808d695fd608170470ad0faec6769aa0ce8f799756e64"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiModern-Regular.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "14665a87fb869b286bb7cb8d2957ed27766e2602c5a0b855cde6c303989c36d3"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "69921363ab95807575a3db32efd31b35a4d8d3044a9b00f0725f34e9af3e424c"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "2594d5ce7b172df040d1ebff6b3010561ed2f433ad31b8f1664f8d9d94ed8d47"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "3016decfcca683119b4bb4089db067b77a55e8b778e369850d2c8d5de71b3fe6"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "08b8f8815f7a025a6d75372973c18e0315b9529de8369938f2b8c7bf6e1cf1a2"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "d156166356e61451354d699ee7f5f1cff0bb48f06b417a70fa316a3a5af6be05"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "19749a7a995c0ad7ca50bd506e92d128623defeb5343777c46a06d7d55c39d47"
+ },
+ {
+  "file": "HurraMIT-HurraSwahiliAjamiRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Swahili Ajami Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "10fb0c795a997f133a7c0a4066ebcd2dcefe970b2fe9b7a55c178cb5d0815548"
+ },
+ {
+  "file": "HurraMIT-HurraUrduDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Urdu Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "f2e4d2afa15a4f5e3cb2e45e417aa24c3463f7fd0e77e734690e1b1bdad5b71f"
+ },
+ {
+  "file": "HurraMIT-HurraUrduDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Urdu Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "67de6cdcf0bcd31feea4c194fd2f3329ec25b38ed3c0cdb68a0d8be9271163f2"
+ },
+ {
+  "file": "HurraMIT-HurraUrduKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Urdu Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "c553b479d3a817212028a77e81f59d72998e1835dea06810c8e5101f03f3a53e"
+ },
+ {
+  "file": "HurraMIT-HurraUrduKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Urdu Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "69c23340b293fd72fb5f157cee81c97363f09e97417c0052c0b4a8b82ea4ff91"
+ },
+ {
+  "file": "HurraMIT-HurraUrduModern-Bold.ttf",
+  "family": "HurraMIT Hurra Urdu Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "5e5b30fa5b3483b85dbec5b1fc82a1e44f45b97d6affd3b4017ef374906d5f67"
+ },
+ {
+  "file": "HurraMIT-HurraUrduModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Urdu Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "81017721f29d1c5f65806179f59307c485d8d6c80247a4bb1713b1c506331d9f"
+ },
+ {
+  "file": "HurraMIT-HurraUrduModern-Light.ttf",
+  "family": "HurraMIT Hurra Urdu Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "0655ef10689b830575182b4d67ce82563ed030c3744e7a0601a295b2ae00f366"
+ },
+ {
+  "file": "HurraMIT-HurraUrduModern-Medium.ttf",
+  "family": "HurraMIT Hurra Urdu Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "ecae4c46fcf520ea0f90b757026150eff4b5daa36813a9c086e8cbf72c4261f5"
+ },
+ {
+  "file": "HurraMIT-HurraUrduModern-Regular.ttf",
+  "family": "HurraMIT Hurra Urdu Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "c2b93d2a028455b90161996c45f77ca7957c6952cbe049ffe5b6c594440d6c60"
+ },
+ {
+  "file": "HurraMIT-HurraUrduNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Urdu Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "3a1f32902dbb7c5267051c69a8fa0509088effcba4d58780a745356eeab0f65f"
+ },
+ {
+  "file": "HurraMIT-HurraUrduNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Urdu Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "5b4ee182e69fea31a1dc05db171770bbefd94f5be8747e8cebec0feebc2032f9"
+ },
+ {
+  "file": "HurraMIT-HurraUrduNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Urdu Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "bf61da821dcb21103ca70de75e26cbdbe65c7ca3a0e3cdd0b31381b99c71ffd3"
+ },
+ {
+  "file": "HurraMIT-HurraUrduNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Urdu Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "80428b6199fdb4ac818b2591e47b383ce470d12a5f18b329a992147424988a82"
+ },
+ {
+  "file": "HurraMIT-HurraUrduNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Urdu Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "0f97f222d9a5c19b795a1492bbb76c3cc3f03e5590e19bf93bce324a70f45be6"
+ },
+ {
+  "file": "HurraMIT-HurraUrduRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Urdu Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "d0d1d05e406041ba77c866d9e574d4e2a947c7b5def00a98249002e374194b22"
+ },
+ {
+  "file": "HurraMIT-HurraUrduRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Urdu Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "8099d53bd373b8572514269eac1e85ddacd919a0a39aed5aafbbcb54117055f5"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Uyghur Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "71de17a83e6e8dcb32359fa97503bd87875828a6933444dc798bb507a09f5396"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Uyghur Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "419b16ea25c8a38c08bc8510a1b4f0ace3746c366011053993da51494de1e93a"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Uyghur Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "be060d026a3af9fd503d34b4a2917ef86f1d025a173556ac24cde209816e625d"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Uyghur Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "dc142fc6f4dda88190ad8ac7e6940a1d3d4d7e97e7a917fa7206bde7498e009c"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurModern-Bold.ttf",
+  "family": "HurraMIT Hurra Uyghur Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "7ac90a8d54d5f2304ef4d0a47c42d86959283f4972deea5fe69d47d8b1dea7b8"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Uyghur Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "f1c93f33c7a6e0cc5fcfebfbac606033ff179484555dae85ff4481da8512f528"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurModern-Light.ttf",
+  "family": "HurraMIT Hurra Uyghur Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "691cc44bc0a9f265873a4bc9c039f2fef426c071ed87751cbfc146298259afa1"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurModern-Medium.ttf",
+  "family": "HurraMIT Hurra Uyghur Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "2bcdcd4af84773e23040acf1b5b106da9237f91c53b9a3ba7fabb9661e635ecd"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurModern-Regular.ttf",
+  "family": "HurraMIT Hurra Uyghur Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "aea36fe776e4d2d911f599a0f907f276b4cd46743df05c19dd91e3e4c0cf31bc"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Uyghur Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "d4d6bb351980c036ddf8b69a23096ea0f109057225de065396ce7422989abfaa"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Uyghur Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "ee1370ac4c36874b548079391199ff96e40ccda8d70e32da766e5214440bb0af"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Uyghur Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "55081a0e4428d1b505da551e36c2a2933b777096441d87df78db825027dc674f"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Uyghur Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "96aab31926e1552dd3c64facdad35f8248bd5041b12c6e983a8e8e12e9d396f9"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Uyghur Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "c00191d4412e6b586d2f52698b97585c51f7710d97ad6a47fe31b43b37e63583"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Uyghur Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "ef0df1a6c456df2543fd8e9e67b15b9d214660ca8f2c8a948d263b149e424320"
+ },
+ {
+  "file": "HurraMIT-HurraUyghurRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Uyghur Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "8dd59d2315abe5393c76749c4d71a8eda3762e9a7a595f0b785baf7b1311186c"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicDisplay-Bold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Display",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "39a47bd1f4b103bc5ec2813accd1782d453cee880104c7334d34d55433e044ce"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicDisplay-Regular.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Display",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "c34b85889302c528a2148fb6ab5af084eb50ea051f7e994bf555238ed726a77a"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicKufi-Bold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Kufi",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "b9d568f995d07a85850e037368c9963aae2c3b41b84431cf58a1b54b3c05ecdb"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicKufi-Regular.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Kufi",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "926b1a92eac4b6cfc1a53e15cb63277836e64c80807082f9b0def4e8cb7432dd"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicModern-Bold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Modern",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "6f007328065a3ba7282b64d296ed41bc5b6fa02675d013ba455041de3183bd44"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicModern-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Modern",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "70c7f814054a568050b8b7bc8a01ff5e890bbceff435c2074037970ea65e6ca7"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicModern-Light.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Modern",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "dedb61f0c5dab7d1605f9541ca17649e8de9ba2c63d35a3a0ae17fa8f91dd45e"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicModern-Medium.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Modern",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "243d398a031e1a3b455e526a23a2a44f5fa361c401b8dfce7af1dd9239092258"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicModern-Regular.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Modern",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "e934c6c460b37825a0f2ba494cde6ba1e01436e944941a973182942da7378fbe"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicNaskh-Bold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Naskh",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "3d3e6d6afc3baad5291ff1df6902ded1d3caa6971b212d4b9878e37396e6146b"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicNaskh-ExtraBold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Naskh",
+  "style": "ExtraBold",
+  "source_category": "languages",
+  "sha256": "2ea87c9fcdb32dd49c6531b99ee28a7adbb90ccace17b38ed30f2ddf7263b445"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicNaskh-Light.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Naskh",
+  "style": "Light",
+  "source_category": "languages",
+  "sha256": "910dce8579b65748870f7986e6212f9be3de98d80d6c498dca064c50c261ae12"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicNaskh-Medium.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Naskh",
+  "style": "Medium",
+  "source_category": "languages",
+  "sha256": "9aac7b35e465dffc7fd6d5b0449cd8ecf410e5f52b4b77585831a9ac273a94be"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicNaskh-Regular.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Naskh",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "2735aad3e9b663c0054b39dadffa861007d354423f120597b67cff7920ee6966"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicRuqaa-Bold.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Ruqaa",
+  "style": "Bold",
+  "source_category": "languages",
+  "sha256": "124e1588c9d38abd041861186cc8fed079703cf28da134aa2e352eaf09e74a1f"
+ },
+ {
+  "file": "HurraMIT-HurraUzbekArabicRuqaa-Regular.ttf",
+  "family": "HurraMIT Hurra Uzbek Arabic script Ruqaa",
+  "style": "Regular",
+  "source_category": "languages",
+  "sha256": "517fa66171c98414d3c897ce6e85c42e6a70c9fe9bc02d155a67a8ddd75fc07a"
+ }
+]
